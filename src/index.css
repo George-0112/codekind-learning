@@ -1,0 +1,21 @@
+:root {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  color: #2d2022;
+  background: #f7f3ec;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --wine: #722F37;
+  --wine-dark: #562127;
+  --cream: #F5EFE6;
+  --gold: #C9A227;
+  --text: #34272a;
+  --muted: #877a7c;
+  --line: #ebe3d8;
+  --white: #fff;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
